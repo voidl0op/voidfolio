@@ -13,8 +13,13 @@
   </head>
   <body>
     <header>
-      <h1>Solio</h1>
-      <h4>Salmane's portfolio</h4>
+      <div id="top">
+        <div id="top-txt">
+          <h1>Solio</h1>
+          <h4>Salmane's portfolio</h4>
+        </div>
+        <img src="Assets/Profile/avatarHead.png" alt="" />
+      </div>
     </header>
     <main class="bento">
       <div id="cards">
@@ -33,22 +38,47 @@
       </div>
       <div id="socials">
         <div id="linkedin" style="grid-area: linkedin">
-          <a href="https://www.linkedin.com/in/salmane-sarghini/" target="_blank">
+          <a
+            href="https://www.linkedin.com/in/salmane-sarghini/"
+            target="_blank"
+          >
             <img src="Assets/Social/Linkedin.svg" alt="linekdin" />
           </a>
         </div>
         <div id="github" style="grid-area: github">
           <a href="https://github.com/voidl0op" target="_blank">
-            <img src="./Assets/Social/github.svg" alt="github" />
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 16 16"
+              width="128"
+              height="128"
+            >
+              <path
+                fill="#ffffff"
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
+  0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13
+  -.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66
+  .07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15
+  -.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0
+  1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82
+  1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48
+  0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8Z"
+              />
+            </svg>
           </a>
         </div>
         <div id="gmail" style="grid-area: gmail">
-          <img src="./Assets/Social/Gmail.svg" alt="">
+          <button type="button">
+            <img src="./Assets/Social/Gmail.svg" alt="gmail" />
+          </button>
         </div>
         <div id="discord" style="grid-area: discord">
-          <img src="Assets/Social/Discord.svg" alt="">
+          <button type="button">
+            <img src="Assets/Social/Discord.svg" alt="discord" />
+          </button>
         </div>
       </div>
     </main>
+    <script src="JS/buttons.js"></script>
   </body>
 </html>
