@@ -7,42 +7,106 @@
   --border-color: #333333;
   --text-color: #000000;
 
-  --linkedin-blue: #0a80b9;
+  --linkedin-blue: #0A66C2;
   --github-background: #1b1f22;
   --discord-purple: #5865f2;
-  --gmail-red: #ea4335;
+  --gmail-white: whitesmoke;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text-color);
+  font-family: system-ui, sans-serif;
+}
+
+header  {
+  margin-top: 0;
+  background: var(--header-background);
+  color: var(--text-color);
+}
+
+header h1, header h4 {
+  margin-top: 0;
 }
 
 .bento {
   display: flex;
   flex-direction: row;
-  gap: 25px;
+  gap: 2rem;
+  height: 90vh;
+  padding: 1rem;
+  box-sizing: border-box;
 }
 
 #cards {
-  flex: 1;
-  background-color: var(--discord-purple);
+  flex: 4;
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  grid-template-rows: 1fr 1fr 1fr 1fr;
+  grid-template-columns: 704fr 857fr 857fr;
+  grid-template-rows: 300fr 421fr;
   grid-template-areas:
     "profile projects projects"
-    "profile projects projects"
-    "profile morocco skills"
     "profile morocco skills";
-  gap: 2rem;
+  gap: 25px;
+}
+
+#cards > div {
+  background: var(--card-background);
+  color: var(--text-color);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-sizing: border-box;
+}
+
+#cards > div p {
+  color: var(--text-color);
+  opacity: 0.6;
 }
 
 #socials {
-  width: 80px;
-  background-color: var(--discord-purple);
+  flex: 0 1 91px;
+  max-width: 91px;
+  aspect-ratio: 91 / 744;
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-rows: repeat(4, 1fr);
+  grid-template-rows: 170fr 20fr 170fr 20fr 170fr 20fr 170fr;
   grid-template-areas:
     "linkedin"
+    "."
     "github"
+    "."
     "gmail"
+    "."
     "discord";
-  gap: 2rem;
+}
+
+#socials > div {
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#socials > div p {
+  display: none;
+}
+
+#socials img {
+  width: 75%;
+}
+
+#linkedin {
+  background: var(--linkedin-blue);
+}
+
+#github {
+  background: var(--github-background);
+}
+
+#gmail {
+  background: var(--gmail-white);
+}
+
+#discord {
+  background: var(--discord-purple);
 }
